@@ -65,12 +65,12 @@ Additional technologies: **SQL · PySide6 · WebSocket · Playwright · REST API
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nathan-caradot&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=nathan-caradot&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=nathan-caradot&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;rank_icon=github" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api?username=nathan-caradot&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;rank_icon=github" alt="GitHub statistics" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nathan-caradot&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=6" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathan-caradot&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;langs_count=6" alt="Most used languages in public repositories" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=nathan-caradot&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true&amp;langs_count=6" />
+    <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nathan-caradot&amp;layout=compact&amp;theme=default&amp;hide_border=true&amp;langs_count=6" alt="Most used languages in public repositories" />
   </picture>
 </p>
 
